@@ -1,0 +1,51 @@
+--- Products (8) ---
+  - Laptop: $999.99
+  - Python Book: $39.99
+  - Headphones: $149.99
+  - Desk Lamp: $29.99
+  - AI Textbook: $89.99
+  - Monitor: $349.99
+  - Notebook: $4.99
+  - Keyboard: $79.99
+--- Instock (6) ---
+  - Laptop: $999.99
+  - Python Book: $39.99
+  - Desk Lamp: $29.99
+  - AI Textbook: $89.99
+  - Monitor: $349.99
+  - Notebook: $4.99
+--- Discount (8) ---
+  - Laptop: $999.99 | discounted: $899.99
+  - Python Book: $39.99 | discounted: $35.99
+  - Headphones: $149.99 | discounted: $134.99
+  - Desk Lamp: $29.99 | discounted: $26.99
+  - AI Textbook: $89.99 | discounted: $80.99
+  - Monitor: $349.99 | discounted: $314.99
+  - Notebook: $4.99 | discounted: $4.49
+  - Keyboard: $79.99 | discounted: $71.99
+--- Electronics (2) ---
+  - Headphones: $149.99
+  - Keyboard: $79.99
+--- Ordered (8) ---
+  - Notebook: $4.99
+  - Desk Lamp: $29.99
+  - Python Book: $39.99
+  - Keyboard: $79.99
+  - AI Textbook: $89.99
+  - Headphones: $149.99
+  - Monitor: $349.99
+  - Laptop: $999.99
+--- Total ---
+  - $1514.94
+=== electronics (4) ===
+  - Laptop: $999.99
+  - Headphones: $149.99
+  - Monitor: $349.99
+  - Keyboard: $79.99
+=== home (1) ===
+  - Desk Lamp: $29.99
+=== books (2) ===
+  - Python Book: $39.99
+  - AI Textbook: $89.99
+=== office (1) ===
+  - Notebook: $4.99
